@@ -63,19 +63,7 @@ def compare_winning_text(lottery_numbers: list, bet_numbers: list) -> str:
     if compare_winning_numbers(lottery_numbers, bet_numbers) > 2:
         winning_text="... You are a winner"
     return winning_text
-"""
-def guess_number (random_number: int):
-    while True:
-        your_number = enter_value()
-        if your_number>random_number:
-            print("Too big!")
-        elif your_number<random_number:
-            print("Too small!")
-        else:
-            print("You win!")
-            break
-    return
-"""
+
 # main
 print(60*"-"+"\n"+f"{CFG_APP_CODE}"+"\n"+60*"-")
 
